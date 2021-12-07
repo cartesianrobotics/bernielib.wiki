@@ -21,5 +21,6 @@ Before you begin, please make sure you followed the [Software update instruction
     3. Go to the “Tools -> Serial Monitor”. Wait for a few seconds. The monitor should give a welcome message.
     4. If the welcome message did not appear, select the other port from the “Tools -> Port”; then repeat the previous step.
 7. Once the port is selected, press the “Upload” button. Wait for the compilation and upload to complete.
+![Upload the code to Arduino](https://github.com/cartesianrobotics/bernielib/blob/master/figures/Bernie_Arduino_Firmware_2.png)
 8. Open the Serial Monitor again, to make sure the welcome message appears.
 9. Continue with the “Software update” instructions.
