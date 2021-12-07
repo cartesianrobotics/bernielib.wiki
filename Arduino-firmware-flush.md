@@ -19,6 +19,7 @@ Before you begin, please make sure you followed the [Software update instruction
     1. From the menu, go to “Tools -> Board” and choose “Arduino/Genuino Uno”.
     2. Go to the “Tools -> Port”. There should be at least two ports. Select the first port.
     3. Go to the “Tools -> Serial Monitor”. Wait for a few seconds. The monitor should give a welcome message.
+    ![Bernie Arduino firmware greeting message](https://github.com/cartesianrobotics/bernielib/blob/master/figures/Bernie_Arduino_Greeting_Message.png)
     4. If the welcome message did not appear, select the other port from the “Tools -> Port”; then repeat the previous step.
 7. Once the port is selected, press the “Upload” button. Wait for the compilation and upload to complete.
 ![Upload the code to Arduino](https://github.com/cartesianrobotics/bernielib/blob/master/figures/Bernie_Arduino_Firmware_2.png)
