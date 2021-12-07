@@ -2,6 +2,8 @@
 
 A fully automated, open source robot for DNA purification. It uses SPRI beads, also known as magnetic beads.
 
+Check the [Manuals](https://github.com/cartesianrobotics/bernielib/wiki/Manuals).
+
 ## What exactly does it do?
 
 It can run two protocols for purifying DNA. 
