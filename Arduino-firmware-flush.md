@@ -13,6 +13,7 @@ Before you begin, please make sure you followed the [Software update instruction
 3. From within the Arduino IDE interface, open the Arduino firmware from the Bernie repository. To do that, go “File -> Open”, then locate your Bernie folder; go to “firmware_arduino”; choose the “Bernie” file. 
     1. The Arduino IDE will prompt you to move it to the sketchbook; proceed.
 4. Press the “Verify” button, to make sure that the code compiles and nothing is wrong.
+![Verify the firmware code](https://github.com/cartesianrobotics/bernielib/blob/master/figures/Bernie_Arduino_Firmware_1.png)
 5. Connect the Bernie robot to your computer’s USB port. Power may or may not be on.
 6. Choose the board and the port
     1. From the menu, go to “Tools -> Board” and choose “Arduino/Genuino Uno”.
