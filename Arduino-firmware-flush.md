@@ -20,7 +20,9 @@ Before you begin, please make sure you followed the [Software update instruction
     2. Go to the “Tools -> Port”. There should be at least two ports. Select the first port.
     3. Go to the “Tools -> Serial Monitor”. Wait for a few seconds. The monitor should give a welcome message.
     ![Bernie Arduino firmware greeting message](https://github.com/cartesianrobotics/bernielib/blob/master/figures/Bernie_Arduino_Greeting_Message.png)
-    4. If the welcome message did not appear, select the other port from the “Tools -> Port”; then repeat the previous step.
+    4. Make sure the settings at the right lower corners are set to "No line ending" and "115200 baud". Otherwise, the serial monitor will return some random letters. Please close the serial monitor and open it again.
+    5. If the welcome message did not appear, select the other port from the “Tools -> Port”; then repeat the previous step.
+    6. If some random letters appear, please check again the settings at the right lower corners are set to "No line ending" and "115200 baud".
 7. Once the port is selected, press the “Upload” button. Wait for the compilation and upload to complete.
 ![Upload the code to Arduino](https://github.com/cartesianrobotics/bernielib/blob/master/figures/Bernie_Arduino_Firmware_2.png)
 8. Open the Serial Monitor again, to make sure the welcome message appears.
