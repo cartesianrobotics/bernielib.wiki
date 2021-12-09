@@ -16,7 +16,7 @@ Before you begin, please make sure you followed the [Software update instruction
 ![Verify the firmware code](https://github.com/cartesianrobotics/bernielib/blob/master/figures/Bernie_Arduino_Firmware_1.png)
 5. Connect the Bernie robot to your computer’s USB port. Power may or may not be on.
 6. Choose the board and the port
-    1. From the menu, go to “Tools -> Board” and choose “Arduino/Genuino Uno”.
+    1. From the menu, go to “Tools -> Board” and choose "Arduino UNO" or “Arduino/Genuino UNO”.
     2. Go to the “Tools -> Port”. There should be at least two ports. Select the first port.
     3. Go to the “Tools -> Serial Monitor”. Wait for a few seconds. The monitor should give a welcome message.
     ![Bernie Arduino firmware greeting message](https://github.com/cartesianrobotics/bernielib/blob/master/figures/Bernie_Arduino_Greeting_Message.png)
