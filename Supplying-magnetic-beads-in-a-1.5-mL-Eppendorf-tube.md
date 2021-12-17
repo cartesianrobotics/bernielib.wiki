@@ -13,3 +13,5 @@ How to setup samplesheet to provide a new tube:
 5. Set the `Beads tube type` to `eppendorf`.
 6. Make sure the `Beads tube column` is 0.
 7. Set the `Beads tube well` to 11. This number is the position of the tube in the "result" array. The closest to you is "0", the furthest is "11".
+
+You can switch back to taking beads from a 5 mL tube by copying the samplesheet settings from the `factory_default` folder.
