@@ -3,4 +3,4 @@
 * [Arduino firmware flush](https://github.com/cartesianrobotics/bernielib/wiki/Arduino-firmware-flush)
 * [Changing the pause between pipette strokes while mixing a liquid](https://github.com/cartesianrobotics/bernielib/wiki/Changing-the-pause-between-pipette-strokes-while-mixing-a-liquid)
 * [Bernie robot pipettes too high failing to uptake a liquid from a tube](https://github.com/cartesianrobotics/bernielib/wiki/Bernie-robot-pipettes-too-high-failing-to-uptake-a-liquid-from-a-tube)
-* [Supplying magnetic beads in a 1.5 mL Eppendorf tube]
+* [Supplying magnetic beads in a 1.5 mL Eppendorf tube](https://github.com/cartesianrobotics/bernielib/wiki/Supplying-magnetic-beads-in-a-1.5-mL-Eppendorf-tube)
