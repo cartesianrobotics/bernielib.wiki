@@ -5,3 +5,4 @@
 * [Bernie robot pipettes too high failing to uptake a liquid from a tube](https://github.com/cartesianrobotics/bernielib/wiki/Bernie-robot-pipettes-too-high-failing-to-uptake-a-liquid-from-a-tube)
 * [Supplying magnetic beads in a 1.5 mL Eppendorf tube](https://github.com/cartesianrobotics/bernielib/wiki/Supplying-magnetic-beads-in-a-1.5-mL-Eppendorf-tube)
 * [The Working area explained](https://github.com/cartesianrobotics/bernielib/wiki/The-Working-area-explained)
+* [The liquid transfer explained](https://github.com/cartesianrobotics/bernielib/wiki/Liquid-transfer-explained)
