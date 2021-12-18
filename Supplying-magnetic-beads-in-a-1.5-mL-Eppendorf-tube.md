@@ -1,4 +1,4 @@
-By default, you should provide the magnetic beads in a 5 mL tube, positioned near the discard tray to the left.
+By default, you should provide the magnetic beads in a 5 mL tube, [positioned near the discard tray to the left](https://github.com/cartesianrobotics/bernielib/wiki/The-Working-area-explained).
 However, you can set the robot to take magnetic beads from any position.
 
 This example will set the Bernie robot to uptake beads from the 1.5 mL Eppendorf tube, placed in the furthest position in the purification results rube array.
