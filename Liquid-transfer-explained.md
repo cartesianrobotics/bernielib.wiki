@@ -31,3 +31,11 @@ The user may choose not to perform the calibration by setting the parameter 'ign
 Normally, the robot calculates the liquid level Z coordinate and inserts the tip slightly below this level. This can not be done, however, if the liquid level is too low. If the robot simply inserts below the liquid level, it may crash the tip into the tube's bottom. Therefore, at a certain threshold, you need to calculate the tip insertion coordinate from the bottom, rather than from the liquid level. Likewise, to make sure the robot takes all the liquid, it will try to wiggle from the side to side.
 
 It is NOT recommended to provide the level of the reagent that would trigger the "low-liquid" procedure. If you have to use low volume, it is better to make the robot uptake the reagent from the smaller tube. See [the example on how to supply magnetic beads in the eppendorf tube](Supplying magnetic beads in a 1.5 mL Eppendorf tube) for the detailed instructions.
+
+# Do you need to blow the extra volume?
+
+When dispensing the liquid, you may have a drop hanging on the pipette tip. You can blow out some extra air to get rid of it. 
+
+# Do you need to touch the tube wall?
+
+You may also get rid of the liquid drop by touching a wall of the tube. By default, the `transferLiquid` function will touch the wall. If you don't want, to touch the wall, provide `touch_wall=False`.
