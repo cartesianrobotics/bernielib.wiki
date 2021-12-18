@@ -16,7 +16,7 @@ The rightmost column is for the purified product and optionally for some reagent
 # Reagents rack
 Has 5 positions (positions 0-4). In the settings, each position is technically represented as (column, row). However, the column is always "0" for the reagents rack. 
 
-![Workspace - reagents rack explained](https://github.com/cartesianrobotics/bernielib/blob/master/figures/workspace_samples_rack.png)
+![Workspace - reagents rack explained](https://github.com/cartesianrobotics/bernielib/blob/master/figures/workspace_reagents_rack.png)
 
 By default, the positions are assigned as follows:
 0. Eluent, 25 mL tube
