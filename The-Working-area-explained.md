@@ -19,8 +19,8 @@ Has 5 positions (positions 0-4). In the settings, each position is technically r
 ![Workspace - reagents rack explained](https://github.com/cartesianrobotics/bernielib/blob/master/figures/workspace_reagents_rack.png)
 
 By default, the positions are assigned as follows:
-0. Eluent, 25 mL tube
-1. Liquid waste, 25 mL tube
-2. Ethanol 80% (or the other washing solution), 25 mL tube
-3. Empty, 25 mL tube
-4. Magnetic beads in a 5 mL tube
+0. (0,0) Eluent, 25 mL tube
+1. (1,0) Liquid waste, 25 mL tube
+2. (2,0) Ethanol 80% (or the other washing solution), 25 mL tube
+3. (3,0) Empty, 25 mL tube
+4. (4,0) Magnetic beads in a 5 mL tube
